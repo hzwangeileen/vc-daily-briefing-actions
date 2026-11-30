@@ -1,8 +1,25 @@
 {
-  "generatedAt": "2026-11-29T15:18:47.333Z",
+  "generatedAt": "2026-11-30T18:47:29.718Z",
   "lookbackHours": 72,
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "Why an AI Crash Could Be the Best Thing for VC | Why the Mega Platforms Have Won | David Clark",
+      "videoId": "iwFT7xz97f0",
+      "url": "https://youtube.com/watch?v=iwFT7xz97f0",
+      "publishedAt": "2026-11-30T15:00:19+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
+      "videoId": "FE8To1gW1Jw",
+      "url": "https://youtube.com/watch?v=FE8To1gW1Jw",
+      "publishedAt": "2026-11-29T20:20:59+00:00"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 2
   }
 }
