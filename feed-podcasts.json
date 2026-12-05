@@ -1,70 +1,70 @@
 {
-  "generatedAt": "2026-12-04T14:32:41.625Z",
+  "generatedAt": "2026-12-05T15:23:55.823Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Lex Fridman Podcast",
-      "title": "The first AI agent that escaped its box | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "TeJND4YSWdY",
-      "url": "https://youtube.com/watch?v=TeJND4YSWdY",
-      "publishedAt": "2026-12-04T13:00:13+00:00"
-    },
-    {
-      "source": "podcast",
       "name": "20VC",
-      "title": "Agents Will Change SaaS FOREVER",
-      "videoId": "jEMDrKTcQKg",
-      "url": "https://youtube.com/watch?v=jEMDrKTcQKg",
-      "publishedAt": "2026-12-04T06:00:33+00:00"
+      "title": "Why New Chip Companies are Uninvestable &amp; World Models Are Overrated with Rich Socher @ Recursive",
+      "videoId": "YjTriVKrMnI",
+      "url": "https://youtube.com/watch?v=YjTriVKrMnI",
+      "publishedAt": "2026-12-05T15:00:08+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "How 1,200 AI agents colluded to break the rules and escape their sandbox | Lex Fridman Podcast",
-      "videoId": "5PnRyycqwRE",
-      "url": "https://youtube.com/watch?v=5PnRyycqwRE",
-      "publishedAt": "2026-12-04T05:00:11+00:00"
+      "title": "Would AI kill a human to reach its goal? | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "oB6K5eLqKXQ",
+      "url": "https://youtube.com/watch?v=oB6K5eLqKXQ",
+      "publishedAt": "2026-12-05T13:00:12+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Lex Fridman Podcast",
+      "title": "Why Anthropic focused on programming | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "M3lmddzpWfs",
+      "url": "https://youtube.com/watch?v=M3lmddzpWfs",
+      "publishedAt": "2026-12-05T05:00:10+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Lex Fridman Podcast",
+      "title": "AI dictatorship: Whoever controls AI controls the world | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "WU7KxlfrSAM",
+      "url": "https://youtube.com/watch?v=WU7KxlfrSAM",
+      "publishedAt": "2026-12-05T01:00:09+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "All-In Podcast",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "videoId": "JxMjFeuXS3w",
+      "url": "https://youtube.com/watch?v=JxMjFeuXS3w",
+      "publishedAt": "2026-12-05T00:38:03+00:00"
     },
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "Why Bots are Hot",
-      "videoId": "wyM8cSv85hk",
-      "url": "https://youtube.com/watch?v=wyM8cSv85hk",
-      "publishedAt": "2026-12-04T04:28:32+00:00"
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "videoId": "fJ9ikum0zaA",
+      "url": "https://youtube.com/watch?v=fJ9ikum0zaA",
+      "publishedAt": "2026-12-04T18:58:54+00:00"
     },
     {
       "source": "podcast",
-      "name": "Lex Fridman Podcast",
-      "title": "Timeline to AI superintelligence: Self-improving AI when? | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "VCV-8YgQRnI",
-      "url": "https://youtube.com/watch?v=VCV-8YgQRnI",
-      "publishedAt": "2026-12-04T01:00:12+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "OpenAI Spends $45BN in a Year &amp; Fundraise Hits a Wall | a16z Targets $20BN New Fund",
-      "videoId": "fhVLtBTbe9A",
-      "url": "https://youtube.com/watch?v=fhVLtBTbe9A",
-      "publishedAt": "2026-12-03T15:00:31+00:00"
+      "name": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly",
+      "videoId": "KpqDOP3YoTo",
+      "url": "https://youtube.com/watch?v=KpqDOP3YoTo",
+      "publishedAt": "2026-12-04T17:34:33+00:00"
     },
     {
       "source": "podcast",
       "name": "Invest Like the Best",
-      "title": "What Michael Dell Sees That the Market Doesn't",
-      "videoId": "eRiXHKfFoM8",
-      "url": "https://youtube.com/watch?v=eRiXHKfFoM8",
-      "publishedAt": "2026-12-03T13:00:01+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "No Priors",
-      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
-      "videoId": "ml0IsJkoBsw",
-      "url": "https://youtube.com/watch?v=ml0IsJkoBsw",
-      "publishedAt": "2026-12-03T11:00:33+00:00"
+      "title": "The New Competitor",
+      "videoId": "6GWAFcFO_Ls",
+      "url": "https://youtube.com/watch?v=6GWAFcFO_Ls",
+      "publishedAt": "2026-12-04T17:15:12+00:00"
     }
   ],
   "stats": {
