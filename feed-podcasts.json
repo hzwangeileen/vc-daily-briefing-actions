@@ -1,49 +1,81 @@
 {
-  "generatedAt": "2026-12-06T15:26:16.048Z",
+  "generatedAt": "2026-12-07T18:51:42.461Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Lex Fridman Podcast",
-      "title": "How to avoid AI killing all humans | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "MI128bqabxo",
-      "url": "https://youtube.com/watch?v=MI128bqabxo",
-      "publishedAt": "2026-12-06T13:00:11+00:00"
+      "name": "All-In Podcast",
+      "title": "Jason Calacanis: The “Bank of Jensen” Is Back in Business",
+      "videoId": "PKikBY9h5JA",
+      "url": "https://youtube.com/watch?v=PKikBY9h5JA",
+      "publishedAt": "2026-12-07T17:19:38+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "Why an AI conspiracy wouldn't need any humans | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "ilFTzfBDCSI",
-      "url": "https://youtube.com/watch?v=ilFTzfBDCSI",
-      "publishedAt": "2026-12-06T05:00:09+00:00"
+      "title": "US vs China: Mutually-assured destruction with AI | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "snqi_5MrcYE",
+      "url": "https://youtube.com/watch?v=snqi_5MrcYE",
+      "publishedAt": "2026-12-07T17:00:12+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Steve Jurvetson",
+      "videoId": "PJl4T1vZ-nI",
+      "url": "https://youtube.com/watch?v=PJl4T1vZ-nI",
+      "publishedAt": "2026-12-07T14:59:21+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "When will AI take white-collar jobs? | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "1zOb-evR1wg",
-      "url": "https://youtube.com/watch?v=1zOb-evR1wg",
-      "publishedAt": "2026-12-06T01:00:09+00:00"
+      "title": "When AI takes every job: What happens to humans? | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "hIvkKcDF_wg",
+      "url": "https://youtube.com/watch?v=hIvkKcDF_wg",
+      "publishedAt": "2026-12-07T13:00:12+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Acquired",
+      "title": "LEGO: The Greatest Toy of All Time (Audio)",
+      "videoId": "1F9aMrQKhA0",
+      "url": "https://youtube.com/watch?v=1F9aMrQKhA0",
+      "publishedAt": "2026-12-07T06:15:39+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Lex Fridman Podcast",
+      "title": "When AI agents invent their own language, we're f*cked | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "3xXjk9pis8o",
+      "url": "https://youtube.com/watch?v=3xXjk9pis8o",
+      "publishedAt": "2026-12-07T05:00:11+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Invest Like the Best",
+      "title": "Dell in the classroom",
+      "videoId": "WsZj2aJ-eyc",
+      "url": "https://youtube.com/watch?v=WsZj2aJ-eyc",
+      "publishedAt": "2026-12-07T00:38:40+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "videoId": "w-qJVSKI0zk",
+      "url": "https://youtube.com/watch?v=w-qJVSKI0zk",
+      "publishedAt": "2026-12-06T17:19:47+00:00"
     },
     {
       "source": "podcast",
       "name": "All-In Podcast",
-      "title": "Chamath: Nvidia May Never Be the Same, Even With Jensen Back",
-      "videoId": "NC4olbz1JXk",
-      "url": "https://youtube.com/watch?v=NC4olbz1JXk",
-      "publishedAt": "2026-12-05T18:39:58+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "David Friedberg: Politicians Want to Seize AI Because It Threatens the Power of “The State”",
-      "videoId": "i7vcSC_fz1s",
-      "url": "https://youtube.com/watch?v=i7vcSC_fz1s",
-      "publishedAt": "2026-12-05T16:00:15+00:00"
+      "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
+      "videoId": "kikUN3UGO20",
+      "url": "https://youtube.com/watch?v=kikUN3UGO20",
+      "publishedAt": "2026-12-06T16:30:39+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 5
+    "podcastEpisodes": 9
   }
 }
