@@ -1,73 +1,33 @@
 {
-  "generatedAt": "2026-12-08T17:55:28.669Z",
+  "generatedAt": "2026-12-09T20:17:58.493Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "Most people won't lose their jobs to AI before it's too late | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "s0Z6qYSvBzw",
-      "url": "https://youtube.com/watch?v=s0Z6qYSvBzw",
-      "publishedAt": "2026-12-08T17:00:10+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "videoId": "RgKcyG61-3Y",
-      "url": "https://youtube.com/watch?v=RgKcyG61-3Y",
-      "publishedAt": "2026-12-08T16:00:27+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
-      "videoId": "S_BFYJ7uN0w",
-      "url": "https://youtube.com/watch?v=S_BFYJ7uN0w",
-      "publishedAt": "2026-12-08T15:00:37+00:00"
+      "title": "Is there a limit to AI intelligence? | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "5t9-aNSyfI8",
+      "url": "https://youtube.com/watch?v=5t9-aNSyfI8",
+      "publishedAt": "2026-12-09T17:00:11+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "How dangerous AI can hide itself | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "OPdvvVuhAkY",
-      "url": "https://youtube.com/watch?v=OPdvvVuhAkY",
-      "publishedAt": "2026-12-08T13:00:13+00:00"
+      "title": "Where are the aliens? AI and the Great Filter | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "4VfgiK_wuaQ",
+      "url": "https://youtube.com/watch?v=4VfgiK_wuaQ",
+      "publishedAt": "2026-12-09T13:00:12+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "$1 million income to all humans by 2035 | Daniel Kokotajlo and Lex Fridman",
-      "videoId": "hgRh7i6SDbk",
-      "url": "https://youtube.com/watch?v=hgRh7i6SDbk",
-      "publishedAt": "2026-12-08T05:00:09+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "Databricks CEO: Companies Are Afraid to Unleash AI",
-      "videoId": "Y90vhs_35ZI",
-      "url": "https://youtube.com/watch?v=Y90vhs_35ZI",
-      "publishedAt": "2026-12-08T00:30:08+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-      "videoId": "Ra9R_egIXLQ",
-      "url": "https://youtube.com/watch?v=Ra9R_egIXLQ",
-      "publishedAt": "2026-12-07T22:57:31+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "Is Elon Musk Right About What’s Next and Wrong About When?",
-      "videoId": "bVuQfDjC9Q0",
-      "url": "https://youtube.com/watch?v=bVuQfDjC9Q0",
-      "publishedAt": "2026-12-07T19:14:21+00:00"
+      "title": "Can AI be conscious? | Daniel Kokotajlo and Lex Fridman",
+      "videoId": "r7oBptc0TMw",
+      "url": "https://youtube.com/watch?v=r7oBptc0TMw",
+      "publishedAt": "2026-12-09T05:00:11+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 8
+    "podcastEpisodes": 3
   }
 }
