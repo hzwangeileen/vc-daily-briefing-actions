@@ -1,25 +1,41 @@
 {
-  "generatedAt": "2026-12-11T23:04:19.450Z",
+  "generatedAt": "2026-12-12T21:51:02.448Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "20VC",
-      "title": "Betting Against Elon is ALWAYS a mistake",
-      "videoId": "dvijKFFQpXQ",
-      "url": "https://youtube.com/watch?v=dvijKFFQpXQ",
-      "publishedAt": "2026-12-11T18:01:16+00:00"
+      "name": "All-In Podcast",
+      "title": "Jason Calacanis on Anthropic: “I don’t trust them. They’re using fear tactics to stop open source.”",
+      "videoId": "_7D2xRTjLbg",
+      "url": "https://youtube.com/watch?v=_7D2xRTjLbg",
+      "publishedAt": "2026-12-12T16:30:21+00:00"
     },
     {
       "source": "podcast",
       "name": "20VC",
-      "title": "Can Too Much Human Feedback Make AI Worse at Reasoning?",
-      "videoId": "23R4jYwh1wg",
-      "url": "https://youtube.com/watch?v=23R4jYwh1wg",
-      "publishedAt": "2026-12-11T06:00:30+00:00"
+      "title": "Factory CRO: How to Close $10M+ Deals in Months &amp; Why AI Sales Salaries Are Insane",
+      "videoId": "YpNnUfXKhHI",
+      "url": "https://youtube.com/watch?v=YpNnUfXKhHI",
+      "publishedAt": "2026-12-12T15:00:20+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "No Priors",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "videoId": "K-7ml6dpVJo",
+      "url": "https://youtube.com/watch?v=K-7ml6dpVJo",
+      "publishedAt": "2026-12-12T02:05:05+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "All-In Podcast",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "videoId": "6wnC6cTiHW0",
+      "url": "https://youtube.com/watch?v=6wnC6cTiHW0",
+      "publishedAt": "2026-12-12T02:02:43+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 4
   }
 }
