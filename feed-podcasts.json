@@ -1,41 +1,17 @@
 {
-  "generatedAt": "2026-12-12T21:51:02.448Z",
+  "generatedAt": "2026-12-13T21:07:36.888Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
       "name": "All-In Podcast",
-      "title": "Jason Calacanis on Anthropic: “I don’t trust them. They’re using fear tactics to stop open source.”",
-      "videoId": "_7D2xRTjLbg",
-      "url": "https://youtube.com/watch?v=_7D2xRTjLbg",
-      "publishedAt": "2026-12-12T16:30:21+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "Factory CRO: How to Close $10M+ Deals in Months &amp; Why AI Sales Salaries Are Insane",
-      "videoId": "YpNnUfXKhHI",
-      "url": "https://youtube.com/watch?v=YpNnUfXKhHI",
-      "publishedAt": "2026-12-12T15:00:20+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "No Priors",
-      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
-      "videoId": "K-7ml6dpVJo",
-      "url": "https://youtube.com/watch?v=K-7ml6dpVJo",
-      "publishedAt": "2026-12-12T02:05:05+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
-      "videoId": "6wnC6cTiHW0",
-      "url": "https://youtube.com/watch?v=6wnC6cTiHW0",
-      "publishedAt": "2026-12-12T02:02:43+00:00"
+      "title": "David Sacks: “There's a very high chance of there actually being a trade war next year.”",
+      "videoId": "unSwfBnLDkU",
+      "url": "https://youtube.com/watch?v=unSwfBnLDkU",
+      "publishedAt": "2026-12-12T22:30:22+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 4
+    "podcastEpisodes": 1
   }
 }
