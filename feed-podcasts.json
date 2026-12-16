@@ -1,57 +1,33 @@
 {
-  "generatedAt": "2026-12-15T01:03:42.288Z",
+  "generatedAt": "2026-12-16T02:04:10.057Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "“Yikes”: Chamath Explains Why the Smart Money is Starting to Panic About AI",
-      "videoId": "lzlI-O3it9c",
-      "url": "https://youtube.com/watch?v=lzlI-O3it9c",
-      "publishedAt": "2026-12-14T20:01:12+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "Why AI Chips and Space Tech Are Catching Investors’ Attention",
-      "videoId": "UM5ho3icOfY",
-      "url": "https://youtube.com/watch?v=UM5ho3icOfY",
-      "publishedAt": "2026-12-14T19:00:36+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "Tripling Revenue Is No Longer Enough | Tranched Rounds are Ponzi Schemes | Creandum GP, Peter Specht",
-      "videoId": "6j05Rs-XxrA",
-      "url": "https://youtube.com/watch?v=6j05Rs-XxrA",
-      "publishedAt": "2026-12-14T15:02:17+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Unsupervised Learning",
-      "title": "What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
-      "videoId": "dL4GstJ-s-Y",
-      "url": "https://youtube.com/watch?v=dL4GstJ-s-Y",
-      "publishedAt": "2026-12-14T14:05:10+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "Friedberg: “If they do this, the US is over.”",
-      "videoId": "sxvrIaZaNa4",
-      "url": "https://youtube.com/watch?v=sxvrIaZaNa4",
-      "publishedAt": "2026-12-14T02:28:03+00:00"
-    },
-    {
-      "source": "podcast",
       "name": "Latent Space",
-      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
-      "videoId": "c6005rsvdAg",
-      "url": "https://youtube.com/watch?v=c6005rsvdAg",
-      "publishedAt": "2026-12-13T22:14:15+00:00"
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "videoId": "RCHv_id4yJU",
+      "url": "https://youtube.com/watch?v=RCHv_id4yJU",
+      "publishedAt": "2026-12-15T21:45:59+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "Why Factory’s CRO Stopped Asking Sales Reps About Their Biggest Deal",
+      "videoId": "_2cn92NEgAA",
+      "url": "https://youtube.com/watch?v=_2cn92NEgAA",
+      "publishedAt": "2026-12-15T15:00:52+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "How Factory Built a Clari Alternative With AI in 35 Minutes",
+      "videoId": "5sfQGmnZTfc",
+      "url": "https://youtube.com/watch?v=5sfQGmnZTfc",
+      "publishedAt": "2026-12-15T06:00:36+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 6
+    "podcastEpisodes": 3
   }
 }
