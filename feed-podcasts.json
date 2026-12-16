@@ -1,33 +1,25 @@
 {
-  "generatedAt": "2026-12-16T02:04:10.057Z",
+  "generatedAt": "2026-12-16T16:54:11.969Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "videoId": "RCHv_id4yJU",
-      "url": "https://youtube.com/watch?v=RCHv_id4yJU",
-      "publishedAt": "2026-12-15T21:45:59+00:00"
+      "name": "Unsupervised Learning",
+      "title": "Ari on why he thinks Ilya is wrong about the data wall",
+      "videoId": "QShWU3j_ZoQ",
+      "url": "https://youtube.com/watch?v=QShWU3j_ZoQ",
+      "publishedAt": "2026-12-16T15:39:58+00:00"
     },
     {
       "source": "podcast",
       "name": "20VC",
-      "title": "Why Factory’s CRO Stopped Asking Sales Reps About Their Biggest Deal",
-      "videoId": "_2cn92NEgAA",
-      "url": "https://youtube.com/watch?v=_2cn92NEgAA",
-      "publishedAt": "2026-12-15T15:00:52+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "How Factory Built a Clari Alternative With AI in 35 Minutes",
-      "videoId": "5sfQGmnZTfc",
-      "url": "https://youtube.com/watch?v=5sfQGmnZTfc",
-      "publishedAt": "2026-12-15T06:00:36+00:00"
+      "title": "Why Harvey and Legora Are Spending Big on Sports Ads",
+      "videoId": "JUIPQAX_R8U",
+      "url": "https://youtube.com/watch?v=JUIPQAX_R8U",
+      "publishedAt": "2026-12-16T13:26:09+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 3
+    "podcastEpisodes": 2
   }
 }
