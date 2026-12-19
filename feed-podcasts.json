@@ -1,57 +1,33 @@
 {
-  "generatedAt": "2026-12-18T12:17:14.079Z",
+  "generatedAt": "2026-12-19T11:42:53.402Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
       "name": "All-In Podcast",
-      "title": "Amazon CEO: AWS will have over a TRILLION dollars in annual revenue in 10-20 years",
-      "videoId": "_sRSveVyX6M",
-      "url": "https://youtube.com/watch?v=_sRSveVyX6M",
-      "publishedAt": "2026-12-17T19:35:55+00:00"
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+      "videoId": "5MY_uE3aTmk",
+      "url": "https://youtube.com/watch?v=5MY_uE3aTmk",
+      "publishedAt": "2026-12-19T00:54:45+00:00"
     },
     {
       "source": "podcast",
       "name": "20VC",
-      "title": "Meta Blocks Instinct: Who Wins the Agent Wars | Bitcoin Collapse &amp; Cyber Stocks Surge",
-      "videoId": "twwbpWMRvv8",
-      "url": "https://youtube.com/watch?v=twwbpWMRvv8",
-      "publishedAt": "2026-12-17T15:00:36+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "OpenAI’s IPO, Nvidia’s Fall &amp; the Future of AI",
-      "videoId": "qoStmKPR09s",
-      "url": "https://youtube.com/watch?v=qoStmKPR09s",
-      "publishedAt": "2026-12-17T15:00:12+00:00"
+      "title": "Why Big Tech Layoffs Are Only Going to Accelerate",
+      "videoId": "mD4tj9H6oCA",
+      "url": "https://youtube.com/watch?v=mD4tj9H6oCA",
+      "publishedAt": "2026-12-18T15:00:38+00:00"
     },
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain",
-      "videoId": "SX1e13JPYvA",
-      "url": "https://youtube.com/watch?v=SX1e13JPYvA",
-      "publishedAt": "2026-12-17T14:00:20+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Unsupervised Learning",
-      "title": "The State of Compute: Neoclouds, GPU Deals, &amp; Inference with Sail CEO Neil Movva",
-      "videoId": "1MBBvIXVrUQ",
-      "url": "https://youtube.com/watch?v=1MBBvIXVrUQ",
-      "publishedAt": "2026-12-17T14:00:11+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Invest Like the Best",
-      "title": "What 15 Years at Warren Buffett's Side Taught Todd Combs",
-      "videoId": "YYp8i_GjTSA",
-      "url": "https://youtube.com/watch?v=YYp8i_GjTSA",
-      "publishedAt": "2026-12-15T13:00:08+00:00"
+      "title": "Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes",
+      "videoId": "5AC_gIAjrtg",
+      "url": "https://youtube.com/watch?v=5AC_gIAjrtg",
+      "publishedAt": "2026-12-18T15:00:26+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 6
+    "podcastEpisodes": 3
   }
 }
