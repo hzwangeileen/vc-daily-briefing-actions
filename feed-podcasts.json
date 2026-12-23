@@ -1,81 +1,57 @@
 {
-  "generatedAt": "2026-12-22T13:44:09.787Z",
+  "generatedAt": "2026-12-23T13:25:15.956Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "What will life be like 1,000 years from now? | Anthropic Engineering Team and Lex Fridman",
-      "videoId": "gcTMQLLCiTc",
-      "url": "https://youtube.com/watch?v=gcTMQLLCiTc",
-      "publishedAt": "2026-12-22T13:00:14+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Invest Like the Best",
-      "title": "Why Great Writing Still Needs a Person Behind It",
-      "videoId": "RtpUypVOF_I",
-      "url": "https://youtube.com/watch?v=RtpUypVOF_I",
-      "publishedAt": "2026-12-22T13:00:09+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "No Priors",
-      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
-      "videoId": "RW2ExRs1U3o",
-      "url": "https://youtube.com/watch?v=RW2ExRs1U3o",
-      "publishedAt": "2026-12-22T11:00:21+00:00"
+      "title": "How Claude Code works | Anthropic Engineering Team and Lex Fridman",
+      "videoId": "r4QuwMhPzg4",
+      "url": "https://youtube.com/watch?v=r4QuwMhPzg4",
+      "publishedAt": "2026-12-23T13:00:12+00:00"
     },
     {
       "source": "podcast",
       "name": "20VC",
-      "title": "Why Raising a $50M VC Fund Makes No Sense",
-      "videoId": "FW7VI99eFcs",
-      "url": "https://youtube.com/watch?v=FW7VI99eFcs",
-      "publishedAt": "2026-12-22T06:00:46+00:00"
+      "title": "The Unexpected Winner of the AI boom",
+      "videoId": "DhTXTDxEJ1o",
+      "url": "https://youtube.com/watch?v=DhTXTDxEJ1o",
+      "publishedAt": "2026-12-23T05:55:31+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "History of programming &amp; AI: From mechanical switches to punch cards to Claude Code | Lex Fridman",
-      "videoId": "Gr9V7Dn0FME",
-      "url": "https://youtube.com/watch?v=Gr9V7Dn0FME",
-      "publishedAt": "2026-12-22T05:00:12+00:00"
+      "title": "AI agent topologies: The science &amp; engineering of AI agent swarms | Anthropic Engineering Team",
+      "videoId": "hsEXSfCd5_w",
+      "url": "https://youtube.com/watch?v=hsEXSfCd5_w",
+      "publishedAt": "2026-12-23T05:00:12+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "The hardest unsolved problems in human civilization | Anthropic Engineering Team and Lex Fridman",
-      "videoId": "Jd7iHs_TWjA",
-      "url": "https://youtube.com/watch?v=Jd7iHs_TWjA",
-      "publishedAt": "2026-12-22T01:00:11+00:00"
+      "title": "How AI swarms solve hard problems | Anthropic Engineering &amp; Claude Code Team and Lex Fridman",
+      "videoId": "e7MRM8HnXQM",
+      "url": "https://youtube.com/watch?v=e7MRM8HnXQM",
+      "publishedAt": "2026-12-23T01:00:10+00:00"
     },
     {
       "source": "podcast",
       "name": "20VC",
-      "title": "Why You Only Need to Get Lucky Once",
-      "videoId": "5SPKvM6oXNE",
-      "url": "https://youtube.com/watch?v=5SPKvM6oXNE",
-      "publishedAt": "2026-12-21T19:00:44+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "videoId": "Jb9useQG_TE",
-      "url": "https://youtube.com/watch?v=Jb9useQG_TE",
-      "publishedAt": "2026-12-21T16:00:18+00:00"
+      "title": "Best Founder, Best Investor, Biggest Comeback &amp; Surprise of the Year | The 2026 Startup Awards",
+      "videoId": "utTTa5vPlrw",
+      "url": "https://youtube.com/watch?v=utTTa5vPlrw",
+      "publishedAt": "2026-12-22T15:00:09+00:00"
     },
     {
       "source": "podcast",
       "name": "20VC",
-      "title": "Smart Founders Need to Start Retardmaxxing",
-      "videoId": "rJHDU-1IxCc",
-      "url": "https://youtube.com/watch?v=rJHDU-1IxCc",
-      "publishedAt": "2026-12-21T14:30:41+00:00"
+      "title": "This AI Agent Just Closed a $75K Deal",
+      "videoId": "OvOevuO88uE",
+      "url": "https://youtube.com/watch?v=OvOevuO88uE",
+      "publishedAt": "2026-12-22T14:55:35+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 9
+    "podcastEpisodes": 6
   }
 }
