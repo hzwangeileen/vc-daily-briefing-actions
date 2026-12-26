@@ -1,49 +1,33 @@
 {
-  "generatedAt": "2026-12-25T13:22:19.872Z",
+  "generatedAt": "2026-12-26T12:41:12.360Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "Most programmers don't read code anymore - Claude Code creator explains | Anthropic Engineering Team",
-      "videoId": "B6u8lH8Q6xc",
-      "url": "https://youtube.com/watch?v=B6u8lH8Q6xc",
-      "publishedAt": "2026-12-25T13:00:11+00:00"
+      "title": "Why Claude Code creator is trying to delete Claude Code | Anthropic Engineering Team and Lex Fridman",
+      "videoId": "zK1Vpv2-YZk",
+      "url": "https://youtube.com/watch?v=zK1Vpv2-YZk",
+      "publishedAt": "2026-12-26T05:00:12+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "Can AI write beautiful code? | Anthropic Engineering &amp; Claude Code Team and Lex Fridman",
-      "videoId": "z0RHNAbhOTk",
-      "url": "https://youtube.com/watch?v=z0RHNAbhOTk",
-      "publishedAt": "2026-12-25T05:00:14+00:00"
+      "title": "Advice for young people interested in AI | Anthropic Engineering &amp; Claude Code Team and Lex Fridman",
+      "videoId": "H6uAAx27AgE",
+      "url": "https://youtube.com/watch?v=H6uAAx27AgE",
+      "publishedAt": "2026-12-26T01:00:10+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "OpenAI's swarm incident - Anthropic team responds | Lex Fridman",
-      "videoId": "XbY98KZsCI4",
-      "url": "https://youtube.com/watch?v=XbY98KZsCI4",
-      "publishedAt": "2026-12-25T01:00:12+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "Perplexity's $1B Comeback",
-      "videoId": "VEdEwUmIFIc",
-      "url": "https://youtube.com/watch?v=VEdEwUmIFIc",
-      "publishedAt": "2026-12-24T20:30:27+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "videoId": "-qR0XiuQCDo",
-      "url": "https://youtube.com/watch?v=-qR0XiuQCDo",
-      "publishedAt": "2026-12-24T19:22:18+00:00"
+      "title": "What is an AI harness? Claude Code creator explains | Anthropic Engineering Team and Lex Fridman",
+      "videoId": "81W_B4YVWoo",
+      "url": "https://youtube.com/watch?v=81W_B4YVWoo",
+      "publishedAt": "2026-12-25T21:00:11+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 5
+    "podcastEpisodes": 3
   }
 }
