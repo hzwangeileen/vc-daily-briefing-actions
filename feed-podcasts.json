@@ -1,33 +1,41 @@
 {
-  "generatedAt": "2026-12-26T12:41:12.360Z",
+  "generatedAt": "2026-12-27T12:53:31.048Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Lex Fridman Podcast",
-      "title": "Why Claude Code creator is trying to delete Claude Code | Anthropic Engineering Team and Lex Fridman",
-      "videoId": "zK1Vpv2-YZk",
-      "url": "https://youtube.com/watch?v=zK1Vpv2-YZk",
-      "publishedAt": "2026-12-26T05:00:12+00:00"
+      "name": "Latent Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "videoId": "ftEec0Ein6E",
+      "url": "https://youtube.com/watch?v=ftEec0Ein6E",
+      "publishedAt": "2026-12-26T23:22:00+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "Why Alex Wang was worth the investment",
+      "videoId": "4TXow1-i_9E",
+      "url": "https://youtube.com/watch?v=4TXow1-i_9E",
+      "publishedAt": "2026-12-26T19:15:34+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "Advice for young people interested in AI | Anthropic Engineering &amp; Claude Code Team and Lex Fridman",
-      "videoId": "H6uAAx27AgE",
-      "url": "https://youtube.com/watch?v=H6uAAx27AgE",
-      "publishedAt": "2026-12-26T01:00:10+00:00"
+      "title": "Why Claude is overly-cautious | Anthropic Engineering &amp; Claude Code Team and Lex Fridman",
+      "videoId": "mCEm4Kvfp4U",
+      "url": "https://youtube.com/watch?v=mCEm4Kvfp4U",
+      "publishedAt": "2026-12-26T17:00:13+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "What is an AI harness? Claude Code creator explains | Anthropic Engineering Team and Lex Fridman",
-      "videoId": "81W_B4YVWoo",
-      "url": "https://youtube.com/watch?v=81W_B4YVWoo",
-      "publishedAt": "2026-12-25T21:00:11+00:00"
+      "title": "Will AI take all jobs? | Anthropic Engineering &amp; Claude Code Team and Lex Fridman",
+      "videoId": "KxEk3bzCJmQ",
+      "url": "https://youtube.com/watch?v=KxEk3bzCJmQ",
+      "publishedAt": "2026-12-26T13:00:11+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 3
+    "podcastEpisodes": 4
   }
 }
