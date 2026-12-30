@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-29T14:45:56.861Z",
+  "generatedAt": "2026-12-30T13:53:55.181Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Invest Like the Best",
-      "title": "What's Still Missing From the Best AI Models | Max Levchin",
-      "videoId": "zTKaVulhRok",
-      "url": "https://youtube.com/watch?v=zTKaVulhRok",
-      "publishedAt": "2026-12-29T13:00:02+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "20VC",
-      "title": "OpenAI Must IPO in 2027",
-      "videoId": "NXya3sy8dsE",
-      "url": "https://youtube.com/watch?v=NXya3sy8dsE",
-      "publishedAt": "2026-12-29T06:00:33+00:00"
+      "name": "Latent Space",
+      "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+      "videoId": "Qsw8ZwEOick",
+      "url": "https://youtube.com/watch?v=Qsw8ZwEOick",
+      "publishedAt": "2026-12-29T21:56:58+00:00"
     },
     {
       "source": "podcast",
       "name": "All-In Podcast",
-      "title": "Hugging Face CEO: AI Companies Are Virtue Signaling About AI Safety",
-      "videoId": "OIAnJF1IrNU",
-      "url": "https://youtube.com/watch?v=OIAnJF1IrNU",
-      "publishedAt": "2026-12-28T22:42:37+00:00"
+      "title": "Hugging Face CEO: AI Companies Are Not Being Honest About Cyberattacks",
+      "videoId": "9YXjJXn0hYs",
+      "url": "https://youtube.com/watch?v=9YXjJXn0hYs",
+      "publishedAt": "2026-12-29T18:57:53+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "Why Adobe, Canva and Figma Should Fear 2027",
+      "videoId": "JDBywWfE3N8",
+      "url": "https://youtube.com/watch?v=JDBywWfE3N8",
+      "publishedAt": "2026-12-29T15:00:49+00:00"
     }
   ],
   "stats": {
