@@ -1,33 +1,25 @@
 {
-  "generatedAt": "2026-12-30T13:53:55.181Z",
+  "generatedAt": "2026-12-31T14:07:17.613Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Latent Space",
-      "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
-      "videoId": "Qsw8ZwEOick",
-      "url": "https://youtube.com/watch?v=Qsw8ZwEOick",
-      "publishedAt": "2026-12-29T21:56:58+00:00"
-    },
-    {
-      "source": "podcast",
       "name": "All-In Podcast",
-      "title": "Hugging Face CEO: AI Companies Are Not Being Honest About Cyberattacks",
-      "videoId": "9YXjJXn0hYs",
-      "url": "https://youtube.com/watch?v=9YXjJXn0hYs",
-      "publishedAt": "2026-12-29T18:57:53+00:00"
+      "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+      "videoId": "jCzAQb0EQgE",
+      "url": "https://youtube.com/watch?v=jCzAQb0EQgE",
+      "publishedAt": "2026-12-30T20:26:52+00:00"
     },
     {
       "source": "podcast",
-      "name": "20VC",
-      "title": "Why Adobe, Canva and Figma Should Fear 2027",
-      "videoId": "JDBywWfE3N8",
-      "url": "https://youtube.com/watch?v=JDBywWfE3N8",
-      "publishedAt": "2026-12-29T15:00:49+00:00"
+      "name": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "videoId": "RlczppXDDs8",
+      "url": "https://youtube.com/watch?v=RlczppXDDs8",
+      "publishedAt": "2026-12-30T18:47:58+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 3
+    "podcastEpisodes": 2
   }
 }
