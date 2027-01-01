@@ -1,25 +1,57 @@
 {
-  "generatedAt": "2026-12-31T14:07:17.613Z",
+  "generatedAt": "2027-01-01T14:44:29.738Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
+      "name": "Lex Fridman Podcast",
+      "title": "Anthropic vs Chinese intelligence: Who wins? | Bruce Schneier and Lex Fridman",
+      "videoId": "ScpPMSSGa_o",
+      "url": "https://youtube.com/watch?v=ScpPMSSGa_o",
+      "publishedAt": "2027-01-01T13:00:12+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "Lex Fridman Podcast",
+      "title": "How NSA spies on people | Bruce Schneier and Lex Fridman",
+      "videoId": "Yhj1oBJfQ2c",
+      "url": "https://youtube.com/watch?v=Yhj1oBJfQ2c",
+      "publishedAt": "2027-01-01T06:04:12+00:00"
+    },
+    {
+      "source": "podcast",
       "name": "All-In Podcast",
-      "title": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
-      "videoId": "jCzAQb0EQgE",
-      "url": "https://youtube.com/watch?v=jCzAQb0EQgE",
-      "publishedAt": "2026-12-30T20:26:52+00:00"
+      "title": "Jason Calacanis: Bitcoin Will NEVER Hit an All-Time High Again",
+      "videoId": "53leRzooW98",
+      "url": "https://youtube.com/watch?v=53leRzooW98",
+      "publishedAt": "2027-01-01T01:30:27+00:00"
     },
     {
       "source": "podcast",
       "name": "Latent Space",
-      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "videoId": "RlczppXDDs8",
-      "url": "https://youtube.com/watch?v=RlczppXDDs8",
-      "publishedAt": "2026-12-30T18:47:58+00:00"
+      "title": "Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)",
+      "videoId": "yqnEXp6Zsi0",
+      "url": "https://youtube.com/watch?v=yqnEXp6Zsi0",
+      "publishedAt": "2026-12-31T23:48:56+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "All-In Podcast",
+      "title": "Chamath: AI Just Put a Shot Clock on Every Line of Software Ever Written",
+      "videoId": "PhKNNTECHdI",
+      "url": "https://youtube.com/watch?v=PhKNNTECHdI",
+      "publishedAt": "2026-12-31T19:00:18+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "All-In Podcast",
+      "title": "David Friedberg: AI Is Uncovering Widespread Fraud in Science and Academia",
+      "videoId": "4YrpqKQndqY",
+      "url": "https://youtube.com/watch?v=4YrpqKQndqY",
+      "publishedAt": "2026-12-31T15:23:16+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 6
   }
 }
