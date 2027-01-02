@@ -1,57 +1,41 @@
 {
-  "generatedAt": "2027-01-01T14:44:29.738Z",
+  "generatedAt": "2027-01-02T13:17:42.559Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "Anthropic vs Chinese intelligence: Who wins? | Bruce Schneier and Lex Fridman",
-      "videoId": "ScpPMSSGa_o",
-      "url": "https://youtube.com/watch?v=ScpPMSSGa_o",
-      "publishedAt": "2027-01-01T13:00:12+00:00"
+      "title": "Cryptography explained by security expert | Bruce Schneier and Lex Fridman",
+      "videoId": "siXhoOdhdB0",
+      "url": "https://youtube.com/watch?v=siXhoOdhdB0",
+      "publishedAt": "2027-01-02T13:00:12+00:00"
+    },
+    {
+      "source": "podcast",
+      "name": "20VC",
+      "title": "The Woman Who Makes Elon Musk's Vision a Reality",
+      "videoId": "kN0XZ-S7XlI",
+      "url": "https://youtube.com/watch?v=kN0XZ-S7XlI",
+      "publishedAt": "2027-01-02T10:00:24+00:00"
     },
     {
       "source": "podcast",
       "name": "Lex Fridman Podcast",
-      "title": "How NSA spies on people | Bruce Schneier and Lex Fridman",
-      "videoId": "Yhj1oBJfQ2c",
-      "url": "https://youtube.com/watch?v=Yhj1oBJfQ2c",
-      "publishedAt": "2027-01-01T06:04:12+00:00"
+      "title": "Is software patching dead? | Bruce Schneier and Lex Fridman",
+      "videoId": "RSgAqOg6NsE",
+      "url": "https://youtube.com/watch?v=RSgAqOg6NsE",
+      "publishedAt": "2027-01-02T05:00:10+00:00"
     },
     {
       "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "Jason Calacanis: Bitcoin Will NEVER Hit an All-Time High Again",
-      "videoId": "53leRzooW98",
-      "url": "https://youtube.com/watch?v=53leRzooW98",
-      "publishedAt": "2027-01-01T01:30:27+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)",
-      "videoId": "yqnEXp6Zsi0",
-      "url": "https://youtube.com/watch?v=yqnEXp6Zsi0",
-      "publishedAt": "2026-12-31T23:48:56+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "Chamath: AI Just Put a Shot Clock on Every Line of Software Ever Written",
-      "videoId": "PhKNNTECHdI",
-      "url": "https://youtube.com/watch?v=PhKNNTECHdI",
-      "publishedAt": "2026-12-31T19:00:18+00:00"
-    },
-    {
-      "source": "podcast",
-      "name": "All-In Podcast",
-      "title": "David Friedberg: AI Is Uncovering Widespread Fraud in Science and Academia",
-      "videoId": "4YrpqKQndqY",
-      "url": "https://youtube.com/watch?v=4YrpqKQndqY",
-      "publishedAt": "2026-12-31T15:23:16+00:00"
+      "name": "Lex Fridman Podcast",
+      "title": "How intelligence agencies spy on people | Bruce Schneier and Lex Fridman",
+      "videoId": "ic9B6hgQnQU",
+      "url": "https://youtube.com/watch?v=ic9B6hgQnQU",
+      "publishedAt": "2027-01-02T01:00:11+00:00"
     }
   ],
   "stats": {
-    "podcastEpisodes": 6
+    "podcastEpisodes": 4
   }
 }
